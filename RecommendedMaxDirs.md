@@ -6,20 +6,20 @@ The following is a list of products and the number of files / directories they s
 
 | System | Flash Cart | Max Dirs |
 |:-------|:----------|:---------:|
-| Nintendo Game Boy (Color) | EverDrive-GBA X5 | 15 |
+| Nintendo Game Boy (Color) | EverDrive-GB (X3/X5/X7) | 12 |
 | | EverDrive-GB | 12 |
-| Nintendo Game Boy Advance | EverDrive-GB (X3 / X5 / X7) | 12 |
+| Nintendo Game Boy Advance | EverDrive-GBA X5 | 15 |
 | | EZ-Flash Omega | 10 |
 | | EZ-Flash IV | 6 (8) |
 | Sega Game Gear | EverDrive-GG | 13 |
-| Sega Genesis / Mega Drive | Mega EverDrive (X3 / X5 / X7) | 21 |
+| Sega Genesis / Mega Drive | Mega EverDrive (X3/X5/X7) | 21 |
 | | EverDrive-MD v3 | 21 |
 
 ## Clone Systems ##
 
 | System | Clone System | Max Dirs |
 |:-------|:------------|:---------:|
-| Nintendo Game Boy Advance | EverDrive-GB (X3 / X5 / X7) | 12 |
+| Nintendo Game Boy Advance | REVO K101+ | 10 |
 
 
 If your favorite product is missing and you know the number of lines, please send a message to me at thysell@gmail.com and I'll update the list.
