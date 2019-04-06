@@ -7,6 +7,7 @@ The following is a list of products that allow organizing your ROMs into sub-dir
 | System | Flash Cart | Max Dirs |
 |:-------|:----------|:---------:|
 | Nintendo DS | R4i+ | 8 |
+| Nintendo Entertainment System | EverDrive N8 (NES/Famicom) | 21 |
 | Nintendo Game Boy | EverDrive-GB (X3/X5/X7) | 12 |
 | | EverDrive-GB | 12 |
 | Nintendo Game Boy Advance | EverDrive-GBA X5 | 15 |
