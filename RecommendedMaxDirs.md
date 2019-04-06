@@ -6,11 +6,12 @@ The following is a list of products and the number of files / directories they s
 
 | System | Flash Cart | Max Dirs |
 |:-------|:----------|:---------:|
-| Nintendo Game Boy (Color) | EverDrive-GB (X3/X5/X7) | 12 |
+| Nintendo DS | R4i+ | 8 |
+| Nintendo Game Boy | EverDrive-GB (X3/X5/X7) | 12 |
 | | EverDrive-GB | 12 |
 | Nintendo Game Boy Advance | EverDrive-GBA X5 | 15 |
-| | EZ-Flash Omega | 10 |
 | | EZ-Flash IV | 6 (8) |
+| | EZ-Flash Omega | 10 |
 | Sega Game Gear | EverDrive-GG | 13 |
 | Sega Genesis / Mega Drive | Mega EverDrive (X3/X5/X7) | 21 |
 | | EverDrive-MD v3 | 21 |
@@ -18,8 +19,18 @@ The following is a list of products and the number of files / directories they s
 ## Clone Systems ##
 
 | System | Clone System | Max Dirs |
-|:-------|:------------|:---------:|
+|:-------|:-------------|:--------:|
 | Nintendo Game Boy Advance | REVO K101+ | 10 |
 
+## Emulators ##
 
-If your favorite product is missing and you know the number of lines, please send a message to me at thysell@gmail.com and I'll update the list.
+| System | Emulator | Max Dirs |
+|:-------|:---------|:--------:|
+| Nintendo 3DS | mGBA | 12 (13) |
+| | PicoDrive for 3DS | 12 (13) |
+| | RetroArch (RGUI) | 16 (17) |
+| | RetroArch (XMB) | 7 (8) |
+| | SNES9x for 3DS | 12 (13) |
+| | VirtuaNES for 3DS | 12 (13) |
+
+If your favorite product is missing send a photo of the screen (filled with files) to me at thysell@gmail.com and I'll update the list.
