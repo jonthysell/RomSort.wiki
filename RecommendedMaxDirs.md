@@ -1,4 +1,4 @@
-The following is a list of products that allow organizing your ROMs into sub-directories, and the number of files / directories that they can show on the screen in their UI. Setting the `Max Directories` of RomSort to the given value will ensure that every alphabetical folder fits on one screen without any scrolling.
+The following is a list of products that use ROMS, allow organizing the ROMs into sub-directories, and the maximum number of files and directories that they can show on screen at once in their UI. Setting the `Max Directories` of RomSort to the given value will ensure that every alphabetical folder fits on one screen without any scrolling.
 
 **Note:** Some products waste lines with directory controls (ie. `Up`, `.`, and / or `..`). For those products, the number given represents the number of lines remaining for files / directories, while the number in parentheses represent the total number of lines that fit on the screen if you scroll.
 
