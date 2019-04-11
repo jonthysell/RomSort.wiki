@@ -27,6 +27,7 @@ The following is a list of products that use ROMS, allow organizing the ROMs int
 
 | System | Emulator | Max Dirs |
 |:-------|:---------|:--------:|
+| Nintendo DS | GameYob | 23 (24) |
 | Nintendo 3DS | mGBA | 12 (13) |
 | | PicoDrive for 3DS | 12 (13) |
 | | RetroArch (RGUI) | 16 (17) |
