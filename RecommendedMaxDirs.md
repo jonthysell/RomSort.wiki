@@ -29,7 +29,9 @@ The following is a list of products that use ROMS, allow organizing the ROMs int
 |:-------|:---------|:--------:|
 | Nintendo DS | GameYob | 23 (24) |
 | | jEnesisDS | 15 (16) |
+| | nesDS | 20 (21) |
 | | S8DS | 22 (23) |
+| | StellaDS | 16 (17) |
 | Nintendo 3DS | mGBA | 12 (13) |
 | | PicoDrive for 3DS | 12 (13) |
 | | RetroArch (RGUI) | 16 (17) |
