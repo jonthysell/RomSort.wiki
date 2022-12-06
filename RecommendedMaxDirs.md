@@ -10,12 +10,14 @@ The following is a list of products that use ROMS, allow organizing the ROMs int
 | Nintendo Entertainment System | EverDrive N8 (NES/Famicom) | 21 |
 | Nintendo Game Boy | EverDrive-GB (X3/X5/X7) | 12 |
 | | EverDrive-GB | 12 |
-| Nintendo Game Boy Advance | EverDrive-GBA X5 | 15 |
+| Nintendo Game Boy Advance | EverDrive GBA (X5/Mini) | 15 |
 | | EZ-Flash IV | 6 (8) |
 | | EZ-Flash Omega | 10 |
-| Sega Game Gear | EverDrive-GG | 13 |
-| Sega Genesis / Mega Drive | Mega EverDrive (X3/X5/X7) | 21 |
+| Sega Master System | Master EverDrive X7 | 17 |
+| Sega Genesis / Mega Drive | Mega EverDrive (X3/X5/X7/PRO) | 21 |
 | | EverDrive-MD v3 | 21 |
+| Sega Game Gear | EverDrive GG X7 | 12 |
+| | EverDrive-GG | 13 |
 
 ## Clone Systems ##
 
